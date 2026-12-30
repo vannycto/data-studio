@@ -14,22 +14,21 @@ export const translations = {
     },
     toggleLabel: 'Switch language',
     hero: {
-      roleBadge: 'BI Developer · Business Intelligence Lead',
+      roleBadge: 'BI / Data Analyst · IT Project Management',
       eyebrow: '01 / INTRODUCTION',
       title: 'Planning, Leading & Building BI Solutions.',
       description:
         'Business Intelligence developer and lead with over 5 years of experience in planning, managing, and developing data visualizations, Tableau Server deployments, and large-scale technology projects.',
-      chips: ['Data Visualization', 'Tableau Server', 'Project Management'],
+      chips: ['Data Visualization', 'BI Tools', 'Project Management'],
       primaryCta: 'Explore Projects',
       secondaryCta: 'About Me',
       visualLabel: 'BI DELIVERY OVERVIEW',
-      visualNodes: ['Database', 'Tableau Server', 'Dashboard'],
+      visualNodes: ['Database', 'Project Management', 'Dashboard'],
     },
     work: {
       eyebrow: '02 / WORK',
       title: 'Selected Projects & Clients',
-      subtitle: 'Tableau dashboards and Tableau Server engagements from my CV.',
-      viewAllCta: 'View all 10 projects',
+      subtitle: 'Selected Tableau dashboard and Tableau Server engagements across enterprise and public sectors.',
       exploreCta: 'Explore case study',
       statuses: {
         discovery: 'In Discovery',
@@ -45,7 +44,7 @@ export const translations = {
         {
           id: 'bi',
           title: 'Data Visualization',
-          description: 'Creating clear Tableau visualizations and dashboards tailored for reporting.',
+          description: 'Creating clear data visualizations and dashboards tailored for reporting using Tableau.',
         },
         {
           id: 'server',
@@ -68,8 +67,8 @@ export const translations = {
       eyebrow: '04 / PROFILE',
       title: 'Over 5 years leading BI and IT delivery.',
       description:
-        'Experienced BI developer and lead across planning, team management, Tableau dashboard development, Tableau Server administration, and project documentation.',
-      focusTitle: 'Technical Skills (per CV)',
+        'Experienced BI developer and lead across planning, team management, dashboard development using Tableau and project documentation.',
+      focusTitle: 'Technical Skills',
       focusItems: [
         'Project Management & Communication',
         'Data Visualization (Tableau)',
@@ -146,6 +145,41 @@ export const translations = {
       },
       experienceTitle: 'Work Experience',
       experiences: [
+        {
+          period: 'Apr 2026 - Nov 2026',
+          title: 'Quality Assurance Tester',
+          org: 'Kognitif Skema Indonesia (Assigned Onsite at BNI)',
+          description: '',
+          highlights: [
+            'Performed Vendor Internal Testing (VIT) to validate application deployments and bug fixes before proceeding to the next testing phase.',
+            'Executed functional and regression testing to ensure system enhancements.',
+            'Identified, documented, and followed up on application defects throughout the testing lifecycle.',         
+          ],
+        },
+        {
+          period: 'Oct 2025 - Apr 2026',
+          title: 'IT Application Support',
+          org: 'Kognitif Skema Indonesia (Assigned Onsite at BNI)',
+          description: '',
+          highlights: [
+            'Supported operational monitoring and production activities within banking project environments using Dynatrace and Kibana.',
+            'Collaborated with internal teams and stakeholders to support deployment processes, issue handling and operational maintenance',
+            'Monitored application performance and analyzed logs to assist troubleshooting and operational issue resolution.',
+            'Assisted monitoring dashboard and operational visibility initiatives to support system stability and tracking processes.',
+          ],
+        },
+        {
+          period: 'Jul 2025 - Dec 2025',
+          title: 'BI Staff',
+          org: 'Kementerian UMKM',
+          description: '',
+          highlights: [
+            'Developed interactive dashboards using Tableau to support strategic decision-making.',
+            'Collaborated with data preparation teams to ensure data accuracy and consistency.',
+            'Delivered project documentation and reports for stakeholders.',
+            'Translated business requirements into effective data visualizations.',
+          ],
+        },
         {
           period: 'Jul 2024 - Apr 2025',
           title: 'Head of IT Developer and Support',
@@ -256,15 +290,15 @@ export const translations = {
       ],
       ctaTitle: 'Looking for BI / Data Analyst or IT Project Management?',
       ctaDescription:
-        'Open to discussions around BI / Data development, or IT project management.',
+        'Open to discussions around BI / Data development or IT project management.',
       ctaPrimary: 'Get in touch',
       ctaSecondary: 'View projects',
     },
     contactPage: {
       eyebrow: "05 / LET'S CONNECT",
-      title: 'Have a BI or Tableau challenge in mind?',
+      title: 'Have a BI /Data or Management in mind?',
       description:
-        'Reach out directly for BI Developer / Lead roles, Tableau dashboard development, Tableau Server installation/upgrade/maintenance, or project management needs.',
+        'Reach out directly for BI, Data Analytics, Dashboard development, Tableau Server installation/upgrade/maintenance, or project management needs.',
       availabilityBadge: 'Open for BI & IT opportunities',
       cards: {
         email: {
@@ -286,7 +320,7 @@ export const translations = {
       copiedEmail: 'Copied',
       noteTitle: 'Helpful details when reaching out',
       notePoints: [
-        'Role or project objective (dashboard development, Tableau Server, or leadership).',
+        'Role or project objective (dashboard development, Tableau Server, or Management Project).',
         'Target environment or timeline constraints.',
         'Key reporting deliverables or team coordination needs.',
       ],
@@ -315,21 +349,21 @@ export const translations = {
     },
     toggleLabel: 'Ganti bahasa',
     hero: {
-      roleBadge: 'BI Developer · Business Intelligence Lead',
+      roleBadge: 'BI / Data Analyst · IT Project Management',
       eyebrow: '01 / PERKENALAN',
-      title: 'Merencanakan, Memimpin & Membangun Solusi BI.',
+      title: 'Merencanakan, Memimpin & Membangun Solusi BI / Data.',
       description:
         'Pengembang dan pimpinan Business Intelligence dengan pengalaman lebih dari 5 tahun dalam merencanakan, mengelola, membuat visualisasi data, deployment Tableau Server, dan menjalankan proyek teknologi berskala besar.',
-      chips: ['Visualisasi Data', 'Tableau Server', 'Manajemen Proyek'],
+      chips: ['Visualisasi Data', 'Analitik Data', 'Manajemen Proyek'],
       primaryCta: 'Lihat Proyek',
       secondaryCta: 'Tentang Saya',
       visualLabel: 'ALUR IMPLEMENTASI BI',
-      visualNodes: ['Database', 'Tableau Server', 'Dashboard'],
+      visualNodes: ['Database', 'BI Tools', 'Dashboard'],
     },
     work: {
       eyebrow: '02 / KARYA',
       title: 'Proyek & Klien Pilihan',
-      subtitle: 'Pengalaman dashboard Tableau dan Tableau Server sesuai CV.',
+      subtitle: 'Implementasi dashboard menggunakan Tableau dan Tableau Server pilihan di sektor enterprise dan publik',
       viewAllCta: 'Lihat semua 10 proyek',
       exploreCta: 'Lihat detail proyek',
       statuses: {
@@ -346,7 +380,7 @@ export const translations = {
         {
           id: 'bi',
           title: 'Visualisasi Data',
-          description: 'Membuat visualisasi dan dashboard Tableau yang jelas untuk kebutuhan pelaporan.',
+          description: 'Membuat visualisasi dan dashboard menggunakan Tableau yang jelas untuk kebutuhan pelaporan.',
         },
         {
           id: 'server',
@@ -369,8 +403,8 @@ export const translations = {
       eyebrow: '04 / PROFIL',
       title: 'Lebih dari 5 tahun memimpin implementasi BI dan IT.',
       description:
-        'Berpengalaman sebagai BI developer dan lead dalam perencanaan proyek, pengelolaan tim, pengembangan dashboard Tableau, administrasi Tableau Server, serta dokumentasi proyek.',
-      focusTitle: 'Keahlian Teknis (sesuai CV)',
+        'Berpengalaman sebagai BI developer dan lead dalam perencanaan proyek, pengelolaan tim, pengembangan dashboard menggunakan Tableau, serta dokumentasi proyek.',
+      focusTitle: 'Keahlian Teknis',
       focusItems: [
         'Manajemen Proyek & Komunikasi',
         'Visualisasi Data (Tableau)',
@@ -396,7 +430,7 @@ export const translations = {
       eyebrow: '02 / KARYA',
       title: 'Proyek & Klien',
       description:
-        'Delapan proyek visualisasi Tableau dan Tableau Server yang tercatat di CV pada sektor pasar modal, pemerintahan, otomotif, regulasi, telekomunikasi, kesehatan, dan pembiayaan.',
+        'Delapan proyek Tableau selesai di sektor enterprise dan publik, beserta dua inisiatif BI pribadi yang sedang berada di tahap In Discovery.',
       filterAll: 'Semua',
       emptyState: 'Belum ada proyek pada tahap status ini.',
       roadmapNoteTitle: 'Rencana Dokumentasi Portofolio',
@@ -441,12 +475,47 @@ export const translations = {
         locationLabel: 'Lokasi',
         locationValue: 'Jakarta Timur, Indonesia',
         focusLabel: 'Fokus Utama',
-        focusValue: 'BI Development, Lead & Tableau Server',
+        focusValue: 'BI / Analitik Data, Visualisasi  dan Manajemen Proyek',
         educationLabel: 'Pendidikan',
-        educationValue: 'University of Trilogy · CEP CCIT FTUI',
+        educationValue: 'Universitas Trilogi · CEP CCIT FTUI',
       },
       experienceTitle: 'Pengalaman Kerja',
       experiences: [
+        {
+          period: 'Apr 2026 - Nov 2026',
+          title: 'Quality Assurance Tester',
+          org: 'Kognitif Skema Indonesia (Penempatan Onsite di BNI)',
+          description: '',
+          highlights: [
+            'Melakukan Vendor Internal Testing (VIT) untuk memvalidasi deployment aplikasi dan perbaikan bug sebelum melanjutkan ke tahap pengujian berikutnya.',
+            'Menjalankan pengujian fungsional dan regresi untuk memastikan peningkatan sistem berjalan sesuai kebutuhan.',
+            'Mengidentifikasi, mendokumentasikan, dan menindaklanjuti cacat aplikasi sepanjang siklus pengujian.',
+          ],
+        },
+        {
+          period: 'Okt 2025 - Apr 2026',
+          title: 'IT Application Support',
+          org: 'Kognitif Skema Indonesia (Penempatan Onsite di BNI)',
+          description: '',
+          highlights: [
+            'Mendukung pemantauan operasional dan aktivitas produksi di lingkungan proyek perbankan menggunakan Dynatrace dan Kibana.',
+            'Berkolaborasi dengan tim internal dan pemangku kepentingan untuk mendukung proses deployment, penanganan kendala, dan pemeliharaan operasional.',
+            'Memantau performa aplikasi dan menganalisis log untuk membantu proses troubleshooting serta penyelesaian kendala operasional.',
+            'Membantu inisiatif dashboard pemantauan dan visibilitas operasional guna mendukung stabilitas sistem serta proses pelacakan.',
+          ],
+        },
+        {
+          period: 'Jul 2025 - Des 2025',
+          title: 'BI Staff',
+          org: 'Kementerian UMKM',
+          description: '',
+          highlights: [
+            'Mengembangkan dashboard interaktif menggunakan Tableau untuk mendukung pengambilan keputusan strategis.',
+            'Berkolaborasi dengan tim persiapan data untuk memastikan akurasi dan konsistensi data.',
+            'Menyediakan dokumentasi proyek dan laporan untuk para pemangku kepentingan.',
+            'Menerjemahkan kebutuhan bisnis ke dalam visualisasi data yang efektif.',
+          ],
+        },
         {
           period: 'Jul 2024 - Apr 2025',
           title: 'Head of IT Developer and Support',
@@ -517,9 +586,9 @@ export const translations = {
       ],
       skillsTitle: 'Keahlian Teknis',
       technicalSkills: [
-        'Project Management',
-        'Data Visualization',
-        'Database Operation',
+        'Manajemen Proyek IT',
+        'Visualisasi Data',
+        'Operasi Database',
         'Technical Writing',
         'Critical Thinking',
         'Communication Skills',
@@ -532,13 +601,13 @@ export const translations = {
       educationTitle: 'Pendidikan',
       educations: [
         {
-          institution: 'University of Trilogy',
-          program: 'Information System - Bachelor of Computer (S. Kom)',
+          institution: 'Universitas Trilogi',
+          program: 'Sistem Informasi - Sarjana Komputer (S. Kom)',
           period: '2016 - 2021',
         },
         {
           institution: 'CEP CCIT FTUI',
-          program: 'Information Technology',
+          program: 'Teknologi Informasi',
           period: '2014 - 2016',
         },
       ],
@@ -555,7 +624,7 @@ export const translations = {
         { name: 'Tableau Certified Associate Architect', period: 'May 2023 - May 2025', status: 'archived' },
         { name: 'Certificate Competence of Associate Data Scientist by BNSP', period: 'Oct 2023 - Oct 2026', status: 'archived' },
       ],
-      ctaTitle: 'Butuh dukungan BI atau Tableau?',
+      ctaTitle: 'Butuh dukungan BI / Analisis Data atau Manajemen Proyek?',
       ctaDescription:
         'Terbuka untuk diskusi posisi BI Developer / Data Analis, atau manajemen proyek IT.',
       ctaPrimary: 'Hubungi saya',

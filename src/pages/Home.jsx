@@ -83,6 +83,15 @@ function HeroDataVisual({ label, nodes }) {
 }
 
 function Home({ lang, t }) {
+  const featuredSlugs = [
+  'idx-tableau-bi',
+  'ojk-tableau-server',
+  'dkm-connect',
+  'kedai-insight',
+  ]
+  const featuredProjects = featuredSlugs
+  .map((slug) => projects.find((project) => project.slug === slug))
+  .filter(Boolean)
   return (
     <>
       <section className="hero-section">
@@ -136,7 +145,7 @@ function Home({ lang, t }) {
           </div>
 
           <div className="projects-grid">
-            {projects.slice(0, 4).map((project) => (
+            {featuredProjects.map((project) => (
               <ProjectCard
                 key={project.slug}
                 project={project}
